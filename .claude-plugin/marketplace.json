@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-seasonal-products-for-dsers",
+  "description": "Plan seasonal and holiday dropshipping products with DSers: find gifts and seasonal products that already sell on AliExpress, 1688, and Alibaba, check real delivery times to your market, and get the last day to order and the day to launch for Valentine's Day, Christmas, and more.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-seasonal-products-for-dsers",
+      "description": "Plan seasonal and holiday dropshipping products with DSers: find gifts and seasonal products that already sell on AliExpress, 1688, and Alibaba, check real delivery times to your market, and get the last day to order and the day to launch for Valentine's Day, Christmas, and more.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-seasonal-products-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-seasonal-products-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "seasonal-products",
+        "holiday-products",
+        "gift-ideas",
+        "gifts",
+        "valentines-day",
+        "mothers-day",
+        "fathers-day",
+        "halloween",
+        "black-friday",
+        "christmas",
+        "christmas-products",
+        "holiday-shipping",
+        "shipping-cutoff",
+        "delivery-time",
+        "trending-products",
+        "products-to-sell",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
